@@ -1,0 +1,150 @@
+/* pacifico-regular - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Pacifico';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/pacifico-v23-latin-regular.woff2') format('woff2'); 
+}
+
+/* CSS Variables */
+:root {
+  --primary-color: rgb(6, 128, 199);
+  --secondary-color: rgb(189, 192, 196);
+  --primary-fontfamily: Arial, Helvetica, sans-serif;
+  --secondary-fontfamily: 'Pacifico', cursive;
+  --text-color: rgb(53, 40, 40);
+  --background-color: whitesmoke;
+  --navigation-height: 55px;
+  --side-margin: 35px;
+}
+
+/* Body Styles */
+body{
+   background-color: var(--background-color);
+   font-family: var(--primary-fontfamily);
+   margin: 0;
+   padding-top: var(--navigation-height);
+   color: var(--text-color);
+}
+
+h1 {
+   font-family: var(--secondary-fontfamily);
+   font-weight: 400;
+   font-size: 1.7rem;
+   margin: 0;
+   position: absolute;
+   left: var(--side-margin);
+   top: 50%;
+   transform: translateY(-50%);
+}
+
+h2 {
+   font-size: 1.1rem;
+   margin: 10px 0;
+   text-align: center;
+}
+
+.inline-listing {
+   display: inline-block;
+}
+
+.inline-style {
+   list-style-type: none;
+   font-weight: bold;
+}
+
+/* Header and Navigation Bar Styles */
+header {
+   border-bottom: 1px solid #1f1f1f49;
+   background-color: inherit;
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: var(--navigation-height);
+   z-index: 1000;
+}
+
+nav {
+   position: absolute;
+   font-size: 0.9rem;
+   right: var(--side-margin);
+   top: 50%;
+   transform: translateY(-50%);
+}
+
+.nav-menu {
+   text-align: center;
+}
+
+.nav-menu a {
+   padding: 8px 15px;
+   text-decoration: none;
+   color: var(--primary-color);
+}
+
+.nav-menu a:hover {
+   color: white;
+   background-color: var(--primary-color);
+   border-radius: 10px; 
+}
+
+/* Hero Styles */
+.hero-menu {
+   font-size: 0.7rem;
+   padding: 10px var(--side-margin);
+}
+
+.hero-menu li {
+   margin-right: 5px;
+}
+
+.hero-menu a {
+   padding: 8px 15px;
+   text-decoration: none;
+   color: var(--text-color);
+   background-color: var(--secondary-color);
+   border-radius: 10px;
+}
+
+/* Instagram Feed Styles */
+#feed {
+   margin: 0 var(--side-margin);
+   padding: 1px 0 0 0;
+}
+
+.feed-title {
+   font-size: 0.75rem;
+   margin: 12px 0 6px 0;
+}
+
+.card {
+  position: relative;
+  width:
+    calc((100% - 50px) / 6); 
+  aspect-ratio: 1 / 1.57;
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card-title {
+  position: absolute;
+  bottom: 7px;
+  left: 7px;
+
+  color: white;  
+  font-size: 0.75rem;
+  font-weight: bold;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  width: calc(100% - 20px);
+}
