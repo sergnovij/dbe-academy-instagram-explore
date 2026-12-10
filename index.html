@@ -8,102 +8,84 @@
     <link rel="stylesheet" href="resources/styles/instagram-styles.css">
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <h1 class="inline-listing">Instagram</h1>
-        <nav class="inline-listing">
-            <ul class="nav-menu inline-style">
-                <li class="inline-listing">
-                    <a href="#">Anmelden</a>
-                </li>
-                <li class="inline-listing">
-                    <a href="#">Registrieren</a>
-                </li>
-            </ul>
-        </nav>
+    <header class="top-bar">
+        <div class="logo">Instagram</div>
+        <ul class="actions ">
+            <li>
+                <a href="#">Anmelden</a>
+            </li>
+            <li>
+                <a href="#">Registrieren</a>
+            </li>
+        </ul>       
     </header>
-    <!-- Main Content -->
-    <main>
-        <section>
-            <h2>Neues entdecken</h2>
-            <ul class="hero-menu inline-style">
-                <li class="inline-listing">
-                    <a href="#">Fotografie</a>
-                </li>
-                <li class="inline-listing">
-                    <a href="#">Zitate</a>
-                </li>
-                <li class="inline-listing">
-                    <a href="#">Akrylnägel</a>
-                </li>
-                <li class="inline-listing">
-                    <a href="#">Frisuren</a>
-                </li>
-                <li class="inline-listing">
-                    <a href="#">Tätowierungen</a>
-                </li>
-            </ul>
-        </section>
-        <div id="feed">
-            <section>
-                <h3 class="feed-title">Travel</h3>
-                <div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/ali-hamza-LXoDQBeAnhg-group1.jpg" alt="Dense green forests with lush trees and natural vegetation">
-                        <div class="card-title">Dense forests</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/alizy-xiao-KNSejCozzyQ-group1.jpg" alt="Beautiful Mediterranean coastline with clear blue water">
-                        <div class="card-title">Mediterranean coastlines</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/ashford-marx-0Ypz_p3JYdU-group1.jpg" alt="Picturesque alpine village surrounded by mountains">
-                        <div class="card-title">Alpine villages</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/daniel-sessler-PfNiYs801ak-group1.jpg" alt="Remote island surrounded by the ocean">
-                        <div class="card-title">Remote islands</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/garrhet-sampson-bd6OIhXW0ns-group1.jpg" alt="Untouched wilderness landscape with expansive natural scenery">
-                        <div class="card-title">Remote wilderness regions</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/sara-ruffoni-CLMrSScsCek-group1.jpg" alt="Traditional fishing village along a scenic coastline">
-                        <div class="card-title">Coastal fishing villages</div>
-                    </div>
-                </div>
-            </section>
-            <section>
-                <h3 class="feed-title">Architecture</h3>
-                <div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/vadim-yefremov-DtOI1v9qjk8-group2.jpg" alt="Modern building showcasing postmodern architectural design">
-                        <div class="card-title">Postmodernism</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/alef-morais-I-8wI6PGeTI-group2.jpg" alt="Sustainable building design incorporating environmentally friendly features">
-                        <div class="card-title">Sustainable Architecture</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/kc-shum-_C2i6J9gKU4-group2.jpg" alt="Contemporary high-tech building featuring advanced materials and structural design">
-                        <div class="card-title">High-Tech Architecture</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/donald-wu-3XvLz7Af2iU-group2.jpg" alt="Contemporary minimalist architecture with clean lines and simple geometric forms">
-                        <div class="card-title">Contemporary Minimalism</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/insung-yoon-7Sg7kvHTrGI-group2.jpg" alt="Japanese Zen architecture featuring simplicity and harmonious design">
-                        <div class="card-title">Japanese Zen Architecture</div>
-                    </div>
-                    <div class="card inline-listing">
-                        <img class="card-img" src="resources/images/rishi-Y--41aGS0FQ-group2.jpg" alt="Futuristic parametric architecture with complex geometric shapes and flowing forms">
-                        <div class="card-title">Futuristic Parametric Architecture</div>
-                    </div>
-                </div>
-            </section>
+    <main class="content">
+        <h1>Neues entdecken</h1>
+        <div class="categories">
+            <button class="btn">Fotografie</button>
+            <button class="btn">Zitate</button>
+            <button class="btn">Acrylnägel</button>
+            <button class="btn">Frisuren</button>
+            <button class="btn">Tätowierungen</button>
         </div>
+        <section class="travel">
+            <h2>Travel</h2>
+            <div class="cards">
+                <div class="card">
+                    <img class="card-img" src="resources/images/ali-hamza-LXoDQBeAnhg-group1.jpg" alt="Dense green forests with lush trees and natural vegetation">
+                    <div class="card-title">Dense forests</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/alizy-xiao-KNSejCozzyQ-group1.jpg" alt="Beautiful Mediterranean coastline with clear blue water">
+                    <div class="card-title">Mediterranean coastlines</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/ashford-marx-0Ypz_p3JYdU-group1.jpg" alt="Picturesque alpine village surrounded by mountains">
+                    <div class="card-title">Alpine villages</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/daniel-sessler-PfNiYs801ak-group1.jpg" alt="Remote island surrounded by the ocean">
+                    <div class="card-title">Remote islands</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/garrhet-sampson-bd6OIhXW0ns-group1.jpg" alt="Untouched wilderness landscape with expansive natural scenery">
+                    <div class="card-title">Remote wilderness regions</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/sara-ruffoni-CLMrSScsCek-group1.jpg" alt="Traditional fishing village along a scenic coastline">
+                    <div class="card-title">Coastal fishing villages</div>
+                </div>
+            </div>
+        </section>
+        <section class="architecture">
+            <h2>Architecture</h2>
+            <div class="cards">
+                <div class="card">
+                    <img class="card-img" src="resources/images/vadim-yefremov-DtOI1v9qjk8-group2.jpg" alt="Modern building showcasing postmodern architectural design">
+                    <div class="card-title">Postmodernism</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/alef-morais-I-8wI6PGeTI-group2.jpg" alt="Sustainable building design incorporating environmentally friendly features">
+                    <div class="card-title">Sustainable Architecture</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/kc-shum-_C2i6J9gKU4-group2.jpg" alt="Contemporary high-tech building featuring advanced materials and structural design">
+                    <div class="card-title">High-Tech Architecture</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/donald-wu-3XvLz7Af2iU-group2.jpg" alt="Contemporary minimalist architecture with clean lines and simple geometric forms">
+                    <div class="card-title">Contemporary Minimalism</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/insung-yoon-7Sg7kvHTrGI-group2.jpg" alt="Japanese Zen architecture featuring simplicity and harmonious design">
+                    <div class="card-title">Japanese Zen Architecture</div>
+                </div>
+                <div class="card">
+                    <img class="card-img" src="resources/images/rishi-Y--41aGS0FQ-group2.jpg" alt="Futuristic parametric architecture with complex geometric shapes and flowing forms">
+                    <div class="card-title">Futuristic Parametric Architecture</div>
+                </div>
+            </div>
+        </section>
     </main>
 </body>
 </html>
