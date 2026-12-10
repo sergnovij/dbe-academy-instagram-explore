@@ -7,8 +7,7 @@ A recreation of Instagram's Explore page built as part of my DBE Academy assignm
 - CSS3
 
 ## 🎯 Learning Goals
-- Understanding the CSS Box Model.
-- Practicing margins, padding and borders.
+- Understanding the CSS Box, Flexbox and Grid Models.
 - Structuring layouts with HTML and CSS.
 - Recreating an existing UI.
 
